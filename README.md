@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Siham 👋
 
-<!--
-**sihamibrahim602-cloud/sihamibrahim602-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer | Full-Stack Enthusiast | Web & App Development
 
-Here are some ideas to get you started:
+Passionate about building interactive and scalable applications, learning new technologies, and delivering creative software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--------------------------------------------------------------------------------------------------------------------------------
+
+## 💻 Technical Skills
+
+### Front-end
+- HTML, CSS, JavaScript, React, TypeScript, Next.js
+
+### Frameworks & Platforms
+- .NET, ASP.NET
+
+### Back-end & Databases
+- C#, Python, Java, Node.js, SQL, API
+
+### Tools
+- Git/GitHub, Azure DevOps, Visual Studio, Figma
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+## 💼 Business & Systems Knowledge
+- Business & systems development  
+- Understanding business processes  
+- Applied system adaptation  
+- Organizational information systems  
